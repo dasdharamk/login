@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>www.student_portal.com</title>
+    <link rel="stylesheet" href="class.css">
+    <link rel="shortcut icon" href="OIP.webp" type="image/x-icon">
+</head>
+<body>
+
+
+   <header style="background-color: rgb(145, 154, 20);"> 
+<nav class="navbar">
+
+    <a href="home.html">home</a>
+    <a href="contact_information.html">contact_information</a>
+    <a href="mission_vission.html">mission_vission</a>
+    <a href="about_us.html">about_us</a>
+
+
+ </nav>
+   </header> 
+
+
+   <footer>
+    <p>&copy; 2024 Student and company. All Rights reserved.</p>
+   </footer>
+    
+</body>
+</html>

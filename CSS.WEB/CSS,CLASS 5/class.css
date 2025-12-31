@@ -1,0 +1,24 @@
+    body{
+        font-family: 'Courier New', Courier, monospace;
+        margin-top: auto;
+        margin-bottom: auto;
+        background-color: rgb(165, 42, 122);
+        background-image: -webkit-image-set(en);
+        background-attachment: fixed;
+
+    }
+    nav{
+        background-color: red(75,65,78);
+        padding: 10px;
+        text-align: center;
+        font-size: medium;
+        font-weight: bold;
+        color: rgb(56, 126, 126);
+    }
+    footer{
+        margin-top: 200px;
+        padding: 15px;
+        color: rgb(68, 244, 10);
+        background-color: rgb(113, 42, 180);
+
+    }
